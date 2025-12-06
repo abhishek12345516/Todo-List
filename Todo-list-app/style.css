@@ -1,0 +1,164 @@
+/* Background Gradient */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #6d72f2, #8f43d6);
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+/* Center Wrapper */
+.container {
+  text-align: center;
+  padding-top: 40px;
+}
+
+/* Heading */
+.title {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  margin-top: 0;
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+/* Input Box */
+#todo-input {
+  width: 320px;
+  max-width: 90%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  margin-top: 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Add Button */
+#add-btn {
+  display: block;
+  margin: 15px auto;
+  background: #392cd1;
+  border: none;
+  padding: 10px 30px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 15px;
+}
+
+#add-btn:hover {
+  background: #271ea5;
+}
+
+/* Todo List Box (outer) */
+#todo-box {
+  margin: 30px auto 0;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  width: 90%;
+  max-width: 450px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+/* Todo List */
+#todo-list {
+  width: 100%;
+  padding: 0;
+  list-style: none;
+}
+
+/* Todo Items */
+#todo-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;   /* equal spacing from both sides */
+  gap: 15px;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 12px 15px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  color: white;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Text Centering Inside the Item */
+.todo-text {
+  flex: 1;                         /* take equal space between checkbox & delete button */
+  text-align: center;              /* CENTER text */
+  word-wrap: break-word;
+  font-size: 14px;
+}
+
+/* Checkbox */
+#todo-list li input[type="checkbox"] {
+  transform: scale(1.2);
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #ff3b3b;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #d92626;
+}
+
+
+/* ----------------------------- */
+/*        RESPONSIVE DESIGN      */
+/* ----------------------------- */
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .title {
+    font-size: 28px;
+  }
+  .subtitle {
+    font-size: 13px;
+  }
+  #todo-input {
+    font-size: 13px;
+    padding: 10px;
+  }
+  #add-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+  #todo-box {
+    padding: 15px;
+  }
+  #todo-list li {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+}
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+  .title {
+    font-size: 32px;
+  }
+  #todo-box {
+    max-width: 400px;
+  }
+}
